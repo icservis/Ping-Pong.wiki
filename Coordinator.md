@@ -1,0 +1,1 @@
+Coordinator is responsible for displaying requested content on device.
