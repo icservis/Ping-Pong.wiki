@@ -13,24 +13,26 @@ Replaces the curent controlelr with new one, views transistion is animated by de
 Loads xib from storyboard and instatiate new controller by storyboard identifier.
 
 ## Coordinator protocol
-Cooridnator protocol is used fro presenting custom controllers on the top od coordinator.
+Coord.nator protocol is used fro presenting custom controllers on the top of coordinator. Controller is added as child view controller to Coordinator controller. Every controller presented keeps reference to Coordinator (as protocol). So the controller can easily communicate with other parts of application.
 
-### Coordinator loadMainMenu()
-
-
-### Coordinator loadGame(level: Player.Difficulty)
+### - loadMainMenu()
+Loads Main Menu controller. Main Menu controlls the sthe start and the end of game.
 
 
-### Coordinator loadPauseMenu(completion: PauseMenuController.CloseBlock?)
+### - loadGame(level: Player.Difficulty)
+Load Game controller. Gamecontroller presents GameScene as it's root view.
+
+### - loadPauseMenu(completion: PauseMenuController.CloseBlock?)
+Loads Pause Menu. Menu is presented modally, but can be closed by gesture.
 
 
-### Coordinator loadGameOver(result: GameResult, completion: GameOverController.CloseBlock?)
+### - loadGameOver(result: GameResult, completion: GameOverController.CloseBlock?)
 
 
-### Coordinator loadCountdownTimer(initialCount:Int, tick: CountDownController.TickBlock?, completion: CountDownController.CompletionBlock?)
+### - loadCountdownTimer(initialCount:Int, tick: CountDownController.TickBlock?, completion: CountDownController.CompletionBlock?)
 
 
-### Coordinator isPlayerAuthenticated() -> Bool
+### - isPlayerAuthenticated() -> Bool
 
 
-### Coordinator loadGameCenterDashboard(completion: GameCenterCloseBlock?)
+### - loadGameCenterDashboard(completion: GameCenterCloseBlock?)
