@@ -3,10 +3,10 @@ Two methods allow to present first controller and later, when requests, replace 
 
 ## Presentation
 
-### loadViewController(_ viewController: UIViewController)
+### - loadViewController(_ viewController: UIViewController)
 Loads first view controller as child controller to coordinator.
 
-### transition(to newController: UIViewController, completion: (() -> Void)? = nil)
+### - transition(to newController: UIViewController, completion: (() -> Void)? = nil)
 Replaces the curent controlelr with new one, views transistion is animated by default transition (cross dissolve).
 
 ## Coordinator protocol
