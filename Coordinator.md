@@ -1,4 +1,13 @@
-Coordinator is responsible for displaying requested content on device.
+Coordinator is responsible for displaying requested content on device. It keeps reference to current controller presented on the top of window.
+Two methods allow to present first controller and later, when requests, replace the current controller with new one. New controller is added as child controller and view is added as subview of coordinator's view.
+
+## Presentation
+
+### loadViewController(_ viewController: UIViewController)
+Loads first view controller as child controller to coordinator.
+
+### transition(to newController: UIViewController, completion: (() -> Void)? = nil)
+Replaces the curent controlelr with new one, views transistion is animated by default transition (cross dissolve).
 
 ## Coordinator protocol
 
