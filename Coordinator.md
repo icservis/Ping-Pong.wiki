@@ -9,7 +9,11 @@ Loads first view controller as child controller to coordinator.
 ### - transition(to newController: UIViewController, completion: (() -> Void)? = nil)
 Replaces the curent controlelr with new one, views transistion is animated by default transition (cross dissolve).
 
+### - instatiateController(identifier: StoryboardIdentifier) -> UIViewController?
+Loads xib from storyboard and instatiate new controller by storyboard identifier.
+
 ## Coordinator protocol
+Cooridnator protocol is used fro presenting custom controllers on the top od coordinator.
 
 ### Coordinator loadMainMenu()
 
